@@ -82,7 +82,8 @@ body{
 
 }
 @media (max-width: 575.98px) {
-    .container {
+    body{
     width: 100%;
 }
 }
+
